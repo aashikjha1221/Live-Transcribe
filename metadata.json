@@ -1,0 +1,7 @@
+{
+  "name": " Live Transcribe",
+  "description": "Real-time speech-to-text and conversational AI using the Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
